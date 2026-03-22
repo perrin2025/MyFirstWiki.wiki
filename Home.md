@@ -2,7 +2,7 @@
 
 ## 📚 学习目录
 - [学习规划与目标](Learning-Plan)
-- [Python基础笔记](Python笔记)
+- [markdown语法](markdown语法)
 - [Git与GitHub实操](Git-GitHub-Notes)
 - [Playwright自动化入门](Playwright-Notes)
 - [Markdown语法速查](Markdown-Guide)

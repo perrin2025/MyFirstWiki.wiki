@@ -2,7 +2,7 @@
 - [首页](Home)
 - 基础学习
   - [学习规划](Learning-Plan)
-  - [Python笔记](Python-Basics)
+  - [Python笔记](Python笔记)
   - [Markdown语法](Markdown-Guide)
 - 工具实操
   - [Git与GitHub](Git-GitHub-Notes)
